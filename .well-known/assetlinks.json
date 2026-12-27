@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.suraj.constructioncalculator",
+        "sha256_cert_fingerprints": ["65:82:43:8F:40:A7:BC:08:04:BA:E0:E3:2F:44:DC:64:33:2B:D9:BF:0A:E6:57:FC:F4:06:87:45:49:7B:F0:69"]
+      }
+    }]
